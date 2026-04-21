@@ -20,7 +20,7 @@ dependencies = [
     "langchain-google-genai>=2.1.7",
     "pydantic>=2.0",
     "pyyaml>=6.0.2",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "jsonlines>=4.0.0",
     "mteb>=0.1.0"
 ]
